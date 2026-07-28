@@ -4,6 +4,7 @@ import DarkLight from "../DarkLight/DarkLight";
 import { useAuth } from "../../context/AuthContext";
 import { useToast } from "../../context/ToastContext";
 import NewVehicle from "../NewVehicle/NewVehicle";
+import PwaInstallButton from "../PwaInstallButton/PwaInstallButton";
 
 export default function Menu({ onAddVehicle }) {
   const { user, isAuthenticated, logout } = useAuth();
@@ -142,6 +143,8 @@ export default function Menu({ onAddVehicle }) {
 
         <div className="flex items-center gap-2 max-[520px]:flex-wrap max-[520px]:justify-center">
           <DarkLight />
+
+          <PwaInstallButton />
 
           {isAuthenticated && (
             <>
