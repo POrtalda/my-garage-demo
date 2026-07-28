@@ -1,5 +1,6 @@
-import { createRoot } from "react-dom/client";
+﻿import { createRoot } from "react-dom/client";
 import "./index.css";
+import "./pwaRegistration.js";
 import { ToastProvider } from "./context/ToastContext.jsx";
 import AppRoutes from "./routes/AppRoutes.jsx";
 import { AuthProvider } from "./context/AuthContext.jsx";
